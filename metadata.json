@@ -1,0 +1,14 @@
+{
+  "name": "Umar Khayam Restaurant",
+  "description": "A professional digital platform for Umar Khayam Restaurant featuring an interactive menu, online ordering, customer dashboard, and admin management with English and Urdu support.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "Firebase Firestore",
+    "Firebase Authentication",
+    "Multi-language (English/Urdu)",
+    "Admin Dashboard",
+    "Online Ordering"
+  ]
+}
